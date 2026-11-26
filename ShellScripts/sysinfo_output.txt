@@ -1,0 +1,14 @@
+============================================================
+Name: Dhruv Rathee | Roll No: BTECH-AIML-C | Date: 2026-11-26 17:06:36 UTC
+============================================================
+CPU Model : 13th Gen Intel(R) Core(TM) i5-1335U
+CPU Cores : 12
+Memory    : Used 608Mi / Total 7.6Gi
+
+Top 3 Processes by CPU Usage:
+    PID    PPID CMD                         %CPU
+     93       1 /usr/lib/systemd/systemd-ud  0.0
+   8044    8040 -bash                        0.0
+      1       0 /sbin/init                   0.0
+============================================================
+Report generated successfully.
